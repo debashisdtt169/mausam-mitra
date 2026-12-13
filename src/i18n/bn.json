@@ -1,0 +1,96 @@
+{
+  "appName": "মৌসুম মিত্র",
+  "appTagline": "ভারতের হাইপার-লোকাল আবহাওয়া মানচিত্র",
+  "flyInTagline": "ভারতের প্রতিটি গ্রামের আবহাওয়া",
+  "searchPlaceholder": "ভারতের শহর, গ্রাম বা জেলা খুঁজুন...",
+  "myLocation": "আমার অবস্থান",
+  "locating": "অবস্থান খোঁজা হচ্ছে...",
+  "mapStyles": {
+    "hybrid": "হাইব্রিড",
+    "satellite": "স্যাটেলাইট",
+    "terrain": "ভূ-প্রকৃতি",
+    "dark": "ডার্ক"
+  },
+  "overlays": {
+    "rainRadar": "বৃষ্টি রাডার",
+    "heatDots": "তাপমাত্রা বিন্দু",
+    "windArrows": "বাতাসের দিক",
+    "alerts": "সতর্কতা"
+  },
+  "hover": {
+    "rainChance": "বৃষ্টি",
+    "loading": "~১ কিমি এলাকা দেখা হচ্ছে...",
+    "tapHint": "১০-দিনের পূর্বাভাসের জন্য ক্লিক বা ট্যাপ করুন"
+  },
+  "detail": {
+    "feelsLike": "অনুভূত তাপমাত্রা",
+    "elevation": "উচ্চতা",
+    "ist": "IST",
+    "areaNote": "এই ~১ কিমি এলাকার পূর্বাভাস",
+    "updatedAgo": "{{mins}} মিনিট আগে আপডেট",
+    "justNow": "এইমাত্র আপডেট হয়েছে",
+    "modelsDisagree": "মডেলগুলির মধ্যে মতভেদ — কম নির্ভরযোগ্যতা",
+    "next48Hours": "পরবর্তী ৪৮ ঘণ্টা",
+    "tenDayForecast": "১০-দিনের পূর্বাভাস",
+    "windAndAtmosphere": "বাতাস ও বায়ুমণ্ডল",
+    "wind": "বাতাস",
+    "gusts": "দমকা হাওয়া",
+    "humidity": "আর্দ্রতা",
+    "dewPoint": "শিশিরাঙ্ক",
+    "uvIndex": "UV সূচক",
+    "pressure": "বায়ুচাপ",
+    "visibility": "দৃশ্যমানতা",
+    "cloudCover": "মেঘ",
+    "airQuality": "বায়ুর গুণমান (AQI)",
+    "aqiUnavailable": "এই স্থানের জন্য AQI তথ্য উপলব্ধ নয়",
+    "sunrise": "সূর্যোদয়",
+    "sunset": "সূর্যাস্ত",
+    "moonPhase": "চাঁদের দশা",
+    "monsoonSeasonCard": "বর্ষা ও মৌসুমি বৃষ্টিপাত",
+    "last7Days": "গত ৭ দিন",
+    "normal7Days": "৩০-বছরের স্বাভাবিক (৭ দিন)",
+    "seasonToDate": "মৌসুমে মোট বৃষ্টি",
+    "seasonNormal": "মৌসুমি স্বাভাবিক",
+    "farmerTipTitle": "কৃষক পরামর্শ",
+    "compareModels": "আবহাওয়া মডেল তুলনা করুন",
+    "model": "মডেল",
+    "temp": "তাপমাত্রা",
+    "rainProb": "বৃষ্টি %",
+    "rain24h": "২৪ঘঃ বৃষ্টি",
+    "snow24h": "২৪ঘঃ তুষারপাত",
+    "shareCard": "কার্ড শেয়ার করুন",
+    "copyLink": "লিঙ্ক কপি করুন",
+    "linkCopied": "লিঙ্ক কপি হয়েছে!",
+    "downloadPng": "1200×630 PNG ডাউনলোড",
+    "close": "বন্ধ করুন",
+    "snowfallDepth": "তুষারের গভীরতা: {{cm}} সেমি",
+    "imdAuthority": "সরকারি সতর্কতা: IMD (mausam.imd.gov.in)"
+  },
+  "seasons": {
+    "winter": "শীতকাল",
+    "summer": "গ্রীষ্ম / প্রাক-বর্ষা",
+    "sw_monsoon": "দক্ষিণ-পশ্চিম মৌসুমি বায়ু",
+    "ne_monsoon": "উত্তর-পূর্ব মৌসুমি বায়ু"
+  },
+  "footer": {
+    "sources": "তথ্য: Open-Meteo (ECMWF/GFS/ICON), ERA5, CAMS। মানচিত্র: Esri, OpenStreetMap। সরকারি সতর্কতা: IMD।",
+    "builtBy": "নির্মাতা: দেবাশীষ দত্ত"
+  },
+  "setup": {
+    "title": "Google Maps API কী প্রয়োজন",
+    "subtitle": "ভারতের লাইভ স্যাটেলাইট আবহাওয়া মানচিত্র দেখতে আপনার Google Maps Platform কী যোগ করুন।",
+    "step1": "১. প্রোজেক্ট রুটে .env.example থেকে .env ফাইল তৈরি করুন।",
+    "step2": "২. একটি Google Cloud কী-তে এই ৫টি API চালু করুন:",
+    "apis": [
+      "Maps JavaScript API",
+      "Geocoding API",
+      "Places API (New)",
+      "Weather API",
+      "Air Quality API"
+    ],
+    "step3": "৩. .env ফাইলে VITE_GOOGLE_MAPS_API_KEY=your_key লিখুন এবং ডেভ সার্ভার রিস্টার্ট করুন।",
+    "securityTip": "আপনার ডোমেইনে (HTTP referrer) কী সীমাবদ্ধ করুন এবং বিলিং বাজেট অ্যালার্ট সেট করুন।",
+    "envHint": "ফাইল: .env → VITE_GOOGLE_MAPS_API_KEY=...",
+    "reload": "কী যোগ করেছি — রিলোড করুন"
+  }
+}

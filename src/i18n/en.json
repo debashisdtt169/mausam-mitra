@@ -1,0 +1,96 @@
+{
+  "appName": "Mausam Mitra",
+  "appTagline": "India's hyper-local weather map",
+  "flyInTagline": "Weather for every village in India",
+  "searchPlaceholder": "Search city, village, or district in India...",
+  "myLocation": "My location",
+  "locating": "Locating...",
+  "mapStyles": {
+    "hybrid": "Hybrid",
+    "satellite": "Satellite",
+    "terrain": "Terrain",
+    "dark": "Dark"
+  },
+  "overlays": {
+    "rainRadar": "Rain radar",
+    "heatDots": "Temperature dots",
+    "windArrows": "Wind arrows",
+    "alerts": "Alerts"
+  },
+  "hover": {
+    "rainChance": "Rain",
+    "loading": "Checking ~1 km cell...",
+    "tapHint": "Click or tap for 10-day forecast"
+  },
+  "detail": {
+    "feelsLike": "Feels like",
+    "elevation": "Elev",
+    "ist": "IST",
+    "areaNote": "Forecast for this ~1 km area",
+    "updatedAgo": "Updated {{mins}} min ago",
+    "justNow": "Updated just now",
+    "modelsDisagree": "Models disagree — lower confidence",
+    "next48Hours": "Next 48 Hours",
+    "tenDayForecast": "10-Day Forecast",
+    "windAndAtmosphere": "Wind & Atmosphere",
+    "wind": "Wind",
+    "gusts": "Gusts",
+    "humidity": "Humidity",
+    "dewPoint": "Dew Point",
+    "uvIndex": "UV Index",
+    "pressure": "Pressure",
+    "visibility": "Visibility",
+    "cloudCover": "Cloud Cover",
+    "airQuality": "Air Quality",
+    "aqiUnavailable": "AQI data unavailable for this point",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "moonPhase": "Moon Phase",
+    "monsoonSeasonCard": "Monsoon & Season Rainfall",
+    "last7Days": "Last 7 days",
+    "normal7Days": "30-yr normal (7d)",
+    "seasonToDate": "Season to date",
+    "seasonNormal": "Season normal",
+    "farmerTipTitle": "Farmer Advisory",
+    "compareModels": "Compare Weather Models",
+    "model": "Model",
+    "temp": "Temp",
+    "rainProb": "Rain %",
+    "rain24h": "24h Rain",
+    "snow24h": "24h Snow",
+    "shareCard": "Share Card",
+    "copyLink": "Copy Link",
+    "linkCopied": "Link copied!",
+    "downloadPng": "Download 1200×630 PNG",
+    "close": "Close",
+    "snowfallDepth": "Snow depth: {{cm}} cm",
+    "imdAuthority": "Official warnings: IMD (mausam.imd.gov.in)"
+  },
+  "seasons": {
+    "winter": "Winter",
+    "summer": "Summer / Pre-monsoon",
+    "sw_monsoon": "South-West Monsoon",
+    "ne_monsoon": "Post-monsoon / NE Monsoon"
+  },
+  "footer": {
+    "sources": "Data: Open-Meteo (ECMWF/GFS/ICON), ERA5, CAMS. Map: Esri, OpenStreetMap. Official warnings: IMD.",
+    "builtBy": "Built by Debashis Dutta"
+  },
+  "setup": {
+    "title": "Google Maps API Key Required",
+    "subtitle": "Add your Google Maps Platform key to unlock the live satellite weather map of India.",
+    "step1": "1. Copy .env.example to .env in the project root.",
+    "step2": "2. Enable these 5 APIs on one Google Cloud key:",
+    "apis": [
+      "Maps JavaScript API",
+      "Geocoding API",
+      "Places API (New)",
+      "Weather API",
+      "Air Quality API"
+    ],
+    "step3": "3. Add VITE_GOOGLE_MAPS_API_KEY=your_key to .env and restart the dev server.",
+    "securityTip": "Restrict your key by HTTP referrer to your domain and set a billing budget alert in Google Cloud Console.",
+    "envHint": "File: .env → VITE_GOOGLE_MAPS_API_KEY=...",
+    "reload": "I've added the key — Reload"
+  }
+}

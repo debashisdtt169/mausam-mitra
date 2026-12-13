@@ -1,0 +1,96 @@
+{
+  "appName": "मौसम मित्र",
+  "appTagline": "भारत का हाइपर-लोकल मौसम मानचित्र",
+  "flyInTagline": "भारत के हर गाँव का मौसम",
+  "searchPlaceholder": "भारत का शहर, गाँव या जिला खोजें...",
+  "myLocation": "मेरा स्थान",
+  "locating": "स्थान खोजा जा रहा है...",
+  "mapStyles": {
+    "hybrid": "हाइब्रिड",
+    "satellite": "सैटेलाइट",
+    "terrain": "भू-भाग",
+    "dark": "डार्क"
+  },
+  "overlays": {
+    "rainRadar": "बारिश रडार",
+    "heatDots": "तापमान बिंदु",
+    "windArrows": "हवा की दिशा",
+    "alerts": "चेतावनी"
+  },
+  "hover": {
+    "rainChance": "बारिश",
+    "loading": "~1 किमी क्षेत्र जाँचा जा रहा है...",
+    "tapHint": "10-दिन के पूर्वानुमान के लिए क्लिक या टैप करें"
+  },
+  "detail": {
+    "feelsLike": "महसूस तापमान",
+    "elevation": "ऊँचाई",
+    "ist": "IST",
+    "areaNote": "इस ~1 किमी क्षेत्र का पूर्वानुमान",
+    "updatedAgo": "{{mins}} मिनट पहले अपडेट",
+    "justNow": "अभी अपडेट हुआ",
+    "modelsDisagree": "मॉडलों में मतभेद — कम विश्वसनीयता",
+    "next48Hours": "अगले 48 घंटे",
+    "tenDayForecast": "10-दिन का पूर्वानुमान",
+    "windAndAtmosphere": "हवा और वायुमंडल",
+    "wind": "हवा",
+    "gusts": "झोंके",
+    "humidity": "नमी",
+    "dewPoint": "ओसांक",
+    "uvIndex": "UV सूचकांक",
+    "pressure": "वायुदाब",
+    "visibility": "दृश्यता",
+    "cloudCover": "बादल",
+    "airQuality": "वायु गुणवत्ता (AQI)",
+    "aqiUnavailable": "इस स्थान के लिए AQI डेटा उपलब्ध नहीं है",
+    "sunrise": "सूर्योदय",
+    "sunset": "सूर्यास्त",
+    "moonPhase": "चंद्र कला",
+    "monsoonSeasonCard": "मानसून और मौसमी वर्षा",
+    "last7Days": "पिछले 7 दिन",
+    "normal7Days": "30-वर्षीय सामान्य (7 दिन)",
+    "seasonToDate": "इस मौसम की कुल बारिश",
+    "seasonNormal": "मौसमी सामान्य",
+    "farmerTipTitle": "किसान सलाह",
+    "compareModels": "मौसम मॉडलों की तुलना करें",
+    "model": "मॉडल",
+    "temp": "तापमान",
+    "rainProb": "बारिश %",
+    "rain24h": "24घं बारिश",
+    "snow24h": "24घं हिमपात",
+    "shareCard": "कार्ड शेयर करें",
+    "copyLink": "लिंक कॉपी करें",
+    "linkCopied": "लिंक कॉपी हो गया!",
+    "downloadPng": "1200×630 PNG डाउनलोड करें",
+    "close": "बंद करें",
+    "snowfallDepth": "बर्फ की गहराई: {{cm}} सेमी",
+    "imdAuthority": "आधिकारिक चेतावनी: IMD (mausam.imd.gov.in)"
+  },
+  "seasons": {
+    "winter": "शीत ऋतु",
+    "summer": "ग्रीष्म / प्री-मानसून",
+    "sw_monsoon": "दक्षिण-पश्चिम मानसून",
+    "ne_monsoon": "उत्तर-पूर्व मानसून"
+  },
+  "footer": {
+    "sources": "डेटा: Open-Meteo (ECMWF/GFS/ICON), ERA5, CAMS। मानचित्र: Esri, OpenStreetMap। आधिकारिक चेतावनी: IMD।",
+    "builtBy": "निर्माता: देबाशीष दत्ता"
+  },
+  "setup": {
+    "title": "Google Maps API कुंजी आवश्यक है",
+    "subtitle": "भारत का लाइव सैटेलाइट मौसम मानचित्र खोलने के लिए अपनी Google Maps Platform कुंजी जोड़ें।",
+    "step1": "1. प्रोजेक्ट रूट में .env.example को .env में कॉपी करें।",
+    "step2": "2. एक ही Google Cloud कुंजी पर ये 5 API सक्षम करें:",
+    "apis": [
+      "Maps JavaScript API",
+      "Geocoding API",
+      "Places API (New)",
+      "Weather API",
+      "Air Quality API"
+    ],
+    "step3": "3. .env में VITE_GOOGLE_MAPS_API_KEY=your_key जोड़ें और डेव सर्वर पुनः प्रारंभ करें।",
+    "securityTip": "कुंजी को अपने डोमेन (HTTP रेफरर) तक सीमित करें और Google Cloud में बिलिंग बजट अलर्ट सेट करें।",
+    "envHint": "फ़ाइल: .env → VITE_GOOGLE_MAPS_API_KEY=...",
+    "reload": "कुंजी जोड़ दी है — पुनः लोड करें"
+  }
+}
